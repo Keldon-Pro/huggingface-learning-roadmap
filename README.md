@@ -4,6 +4,15 @@ A practical, project-based path from pretrained-model inference to training, eva
 
 > **Recommended strategy:** learn AI in three passes with different goals and depth: **Application track** first, then **Engineering track**, then **Research track** if needed.
 
+## Why this roadmap
+
+AI learning materials are abundant but scattered, which leaves beginners unsure what to study or in what order. This roadmap is built around a few deliberate design objectives:
+
+- **One coherent path, beginner to master.** Instead of hunting through disconnected tutorials, you follow a single end-to-end path anchored on Hugging Face—a central, widely used AI platform—so you always know what comes next.
+- **Learn AI three times, not once.** Rather than committing to a single track, everyone progresses through the same core stages in three passes with increasing focus and depth: **Application** (use AI quickly), **Engineering** (build and improve AI systems), and **Research** (study the fundamentals, optional if you want to go that deep).
+- **Early feedback and motivation.** The Application-first order gets you a working result fast, so you can have fun with AI and gain momentum before tackling harder engineering and research topics.
+- **Iterative, spiral mastery.** Core stages are revisited each pass with higher technical expectations, reinforcing concepts over time instead of teaching them once and moving on.
+
 ## Three-track roadmap (progressive depth)
 
 This roadmap is intentionally iterative: you revisit core stages with deeper technical expectations each pass.
