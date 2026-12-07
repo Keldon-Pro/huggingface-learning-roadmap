@@ -2,29 +2,69 @@
 
 A practical, project-based path from pretrained-model inference to training, evaluation, efficient fine-tuning, post-training, agents, and deployment.
 
-> **Recommended approach:** Learn the core ecosystem first, then specialize. Do not try to learn every Hugging Face library at once.
+> **Recommended strategy:** learn AI in three passes with different goals and depth: **Application track** first, then **Engineering track**, then **Research track** if needed.
 
-## Learning sequence
+## Three-track roadmap (progressive depth)
 
-| Stage | Topic | Level | Suggested time |
-|---:|---|---|---:|
-| 1 | [Hugging Face Hub](#1-hugging-face-hub) | Beginner | 2-3 days |
-| 2 | [Transformers](#2-transformers) | Beginner-Intermediate | 1-2 weeks |
-| 3 | [Datasets and Tokenizers](#3-datasets-and-tokenizers) | Intermediate | 1 week |
-| 4 | [Model training](#4-model-training) | Intermediate-Advanced | 2 weeks |
-| 5 | [Evaluation](#5-evaluation) | Intermediate-Advanced | 1 week |
-| 6 | [Accelerate and PEFT](#6-accelerate-and-peft) | Advanced | 2-3 weeks |
-| 7 | [TRL, agents, and deployment](#7-trl-agents-and-deployment) | Advanced | 2-4 weeks |
+This roadmap is intentionally iterative: you revisit core stages with deeper technical expectations each pass.
+
+![Three-track Hugging Face learning roadmap](assets/three-track-roadmap.png)
+
+| Track | Approx. time | Focus | Stage order |
+|---|---:|---|---|
+| Application | ~3 weeks | Use AI quickly and get early feedback | `1 -> 2 -> 9` |
+| Engineering | ~9 weeks | Build and improve AI systems | `0 -> 1 -> 2 -> 3 -> 4 -> 6 -> 9` |
+| Research | ~11 weeks | Evaluate deeply and study fundamental methods | `0 -> 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7` |
+
+### Stage index
+
+- **0:** PyTorch fundamentals
+- **1:** Hugging Face Hub
+- **2:** Transformers
+- **3:** Datasets and Tokenizers
+- **4:** Model training
+- **5:** Evaluation
+- **6:** Accelerate and PEFT
+- **7:** TRL and agents
+- **9:** Deployment
 
 ## Progress checklist
 
-- [ ] Stage 1: Hugging Face Hub
-- [ ] Stage 2: Transformers
-- [ ] Stage 3: Datasets and Tokenizers
-- [ ] Stage 4: Model training
-- [ ] Stage 5: Evaluation
-- [ ] Stage 6: Accelerate and PEFT
-- [ ] Stage 7: TRL, agents, and deployment
+- [ ] Complete Application track (`1 -> 2 -> 9`)
+- [ ] Complete Engineering track (`0 -> 1 -> 2 -> 3 -> 4 -> 6 -> 9`)
+- [ ] Complete Research track (`0 -> 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7`)
+
+### Why this order works
+
+- You get hands-on wins early (fast motivation and product feedback)
+- You then build implementation depth to improve real systems
+- You can move into research only when it has concrete context
+
+---
+
+## 0. PyTorch fundamentals
+
+**Level:** Beginner-Intermediate
+**Time:** 1-2 weeks
+**Goal:** Build enough training intuition to debug and improve model behavior.
+
+### Learn
+
+- Tensors, autograd, and modules
+- Forward and backward passes
+- Loss functions and optimizers
+- Dataloaders and batching
+- Basic training and validation loops
+- Device placement and mixed precision basics
+
+### Resources
+
+- [PyTorch tutorials](https://pytorch.org/tutorials/)
+- [PyTorch docs](https://pytorch.org/docs/stable/index.html)
+
+### Practice project
+
+Train a small text classifier in raw PyTorch (without `Trainer`) and log loss, accuracy, and failure cases.
 
 ---
 
@@ -239,11 +279,11 @@ Fine-tune an open-source LLM with LoRA. Compare it against a frozen pretrained b
 
 ---
 
-## 7. TRL, agents, and deployment
+## 7. TRL and agents
 
 **Level:** Advanced
 **Time:** 2-4 weeks
-**Goal:** Select a specialization and turn model knowledge into a working system.
+**Goal:** Learn post-training and agentic system design.
 
 Choose one or more of the following branches.
 
@@ -262,28 +302,58 @@ Learn tool calling, agent loops, planning and execution, multi-step workflows, a
 - [smolagents documentation](https://huggingface.co/docs/smolagents)
 - Project: Build an agent that searches technical documentation, executes code, and evaluates its own results.
 
-### C. Deployment
+## 9. Deployment
 
-Learn Gradio, Spaces, Inference Endpoints, model serving, API integration, deployment constraints, and cost.
+**Level:** Intermediate-Advanced
+**Time:** 3-7 days for first deployment, then iterative improvements
+**Goal:** Ship a useful model-backed application and gather real user feedback.
+
+### Learn
+
+- Gradio app structure and UX basics
+- Spaces setup and hardware choices
+- Inference Endpoints and API integration
+- Cost, latency, throughput, and reliability tradeoffs
+- Monitoring, logging, and versioned rollouts
+
+### Resources
 
 - [Spaces documentation](https://huggingface.co/docs/hub/spaces)
 - [Gradio documentation](https://www.gradio.app/docs)
-- Project: Deploy a fine-tuned model as a usable application.
+- [Inference Endpoints documentation](https://huggingface.co/docs/inference-endpoints)
+
+### Practice project
+
+Deploy one project from Stage 2 or Stage 6, expose it with an API and UI, and collect feedback from at least five users.
 
 ---
 
 ## Suggested repository workflow
 
-Use one branch or folder for each stage as you progress:
+Use one top-level folder per track, with stage subfolders:
 
 ```text
-stage-1-hub/
-stage-2-transformers/
-stage-3-datasets-tokenizers/
-stage-4-training/
-stage-5-evaluation/
-stage-6-accelerate-peft/
-stage-7-advanced/
+application-track/
+  stage-1-hub/
+  stage-2-transformers/
+  stage-9-deployment/
+engineering-track/
+  stage-0-pytorch/
+  stage-1-hub/
+  stage-2-transformers/
+  stage-3-datasets-tokenizers/
+  stage-4-training/
+  stage-6-accelerate-peft/
+  stage-9-deployment/
+research-track/
+  stage-0-pytorch/
+  stage-1-hub/
+  stage-2-transformers/
+  stage-3-datasets-tokenizers/
+  stage-4-training/
+  stage-5-evaluation/
+  stage-6-accelerate-peft/
+  stage-7-trl-agents/
 ```
 
 For every project, record:
