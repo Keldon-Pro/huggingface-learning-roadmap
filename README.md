@@ -8,7 +8,20 @@ A practical, project-based path from pretrained-model inference to training, eva
 
 This roadmap is intentionally iterative: you revisit core stages with deeper technical expectations each pass.
 
-![Three-track Hugging Face learning roadmap](assets/three-track-roadmap.png)
+```mermaid
+flowchart LR
+  subgraph A[Application Track (~3 weeks)\nUse AI quickly]
+    A1["1 Hub"] --> A2["2 Transformers"] --> A9["9 Deployment"]
+  end
+
+  subgraph E[Engineering Track (~9 weeks)\nBuild and improve systems]
+    E0["0 PyTorch"] --> E1["1 Hub"] --> E2["2 Transformers"] --> E3["3 Data Pipeline"] --> E4["4 Training"] --> E6["6 PEFT"] --> E9["9 Deployment"]
+  end
+
+  subgraph R[Research Track (~11 weeks)\nEvaluation-first depth]
+    R0["0 PyTorch"] --> R1["1 Hub"] --> R2["2 Transformers"] --> R3["3 Data Pipeline"] --> R4["4 Training"] --> R5["5 Evaluation"] --> R6["6 PEFT"] --> R7["7 TRL"]
+  end
+```
 
 | Track | Approx. time | Focus | Stage order |
 |---|---:|---|---|
