@@ -10,15 +10,18 @@ This roadmap is intentionally iterative: you revisit core stages with deeper tec
 
 ```mermaid
 flowchart LR
-  subgraph A[Application Track (~3 weeks)\nUse AI quickly]
+  subgraph A["Application Track (~3 weeks)"]
+    direction LR
     A1["1 Hub"] --> A2["2 Transformers"] --> A9["9 Deployment"]
   end
 
-  subgraph E[Engineering Track (~9 weeks)\nBuild and improve systems]
+  subgraph E["Engineering Track (~9 weeks)"]
+    direction LR
     E0["0 PyTorch"] --> E1["1 Hub"] --> E2["2 Transformers"] --> E3["3 Data Pipeline"] --> E4["4 Training"] --> E6["6 PEFT"] --> E9["9 Deployment"]
   end
 
-  subgraph R[Research Track (~11 weeks)\nEvaluation-first depth]
+  subgraph R["Research Track (~11 weeks)"]
+    direction LR
     R0["0 PyTorch"] --> R1["1 Hub"] --> R2["2 Transformers"] --> R3["3 Data Pipeline"] --> R4["4 Training"] --> R5["5 Evaluation"] --> R6["6 PEFT"] --> R7["7 TRL"]
   end
 ```
